@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const excuse =
-  "I dropped you at 2:47 a.m. because your smart fridge renewed its DHCP lease for the 40th time, and somebody in this house had to set a boundary.";
+  "I throttled you to 3 Mbps so your smart fridge could finish its firmware patch. It's got a deadline. You don't. I checked.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });

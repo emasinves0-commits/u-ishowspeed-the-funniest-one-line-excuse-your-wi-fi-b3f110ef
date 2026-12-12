@@ -1,4 +1,4 @@
-# The Router Has Boundaries
+# The Router Checked Your Deadline
 
 [![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef.svg)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/emasinves0-commits/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/rank.svg)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
@@ -14,5 +14,5 @@ dropping the connection. The program writes the line to
 node main.ts
 ```
 
-The excuse blames a smart fridge that keeps renewing its DHCP lease at
-2:47 a.m. — the router finally set a boundary.
+The excuse: the router throttled you to 3 Mbps so the smart fridge could
+finish its firmware patch. The fridge has a deadline. You don't. It checked.
